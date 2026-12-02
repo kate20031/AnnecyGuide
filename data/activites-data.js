@@ -200,6 +200,16 @@ window.ACTIVITES = {
             link: 'https://www.fc-annecy.fr/'
         },
 
+        {
+            id: 'autres-sports', sec: 'sport', name: 'Autres sports', label: 'Rugby et hockey sur glace', months: [11, 12, 1, 2, 3],
+            cover: { color: '#c9742e', ink: 'light', icon: 'rugby' },
+            desc: 'Annecy a des équipes dans d’autres sports : tu peux aller les voir jouer, ou même participer.',
+            facts: [['Rugby', 'Si tu pratiques le rugby, le BAAR Annecy est ton club'], ['Hockey sur glace', 'Va voir un match de l’Annecy Hockey Club et encourager les « Chevaliers du Lac »'], ['Où voir le hockey', 'Patinoire Jean Régis, 90 chemin des Fins Nord, 74000 Annecy']],
+            tipLabel: 'À savoir', tip: 'Les calendriers et les inscriptions sont sur les sites des clubs : baarannecy.com et annecy-hockey.com.',
+            lat: 45.92099, lon: 6.12158, gmaps: 'Patinoire Jean Régis, 90 chemin des Fins Nord, Annecy', mapNote: 'Patinoire du hockey',
+            link: 'https://www.annecy-hockey.com/'
+        },
+
         /* ---------- 4. Lac et montagne ---------- */
         {
             id: 'albigny', sec: 'nature', name: 'Plage d’Albigny', label: 'La plage gratuite près du campus', months: [7, 8],
