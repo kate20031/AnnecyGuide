@@ -176,17 +176,6 @@ window.ACTIVITES = {
         },
 
         {
-            id: 'maxi-race', sec: 'sport', name: 'Maxi-Race', label: 'Le trail du tour du lac', months: [5],
-            cover: { color: '#ff7a1a', ink: 'light', icon: 'run' },
-            desc: ['La Maxi-Race est la grande course de trail autour du lac d’Annecy. Le même week-end, plusieurs distances permettent à chacun de trouver la sienne, en solo ou en relais. Même sans courir, c’est une très belle ambiance à vivre en spectateur ou en bénévole.',
-                'La course phare, le Tour du Lac, fait 100 km avec plus de 5 000 m de dénivelé positif.'],
-            facts: [['Prochaine édition', 'Du 28 au 30 mai 2027 (course de 100 km le samedi 29 mai)'], ['Lieu', 'Autour du lac d’Annecy'], ['Inscription', 'Sur le site officiel, avec tirage au sort ou liste d’attente : les places partent très vite']],
-            lists: { 'Les distances': ['Quart du Tour du Lac : environ 20 km, au départ du Semnoz', 'Demi Tour : 55 km, au départ de Doussard (jusqu’à 1 650 m d’altitude)', 'Tour du Lac : 100 km, environ 5 400 m de dénivelé positif', 'Solo ou relais selon les formats'] },
-            tipLabel: 'À savoir', tip: 'Les tarifs et les dates d’inscription changent chaque année : consulte le site de la course dès l’automne.',
-            lat: 45.89926, lon: 6.12939, gmaps: 'Maxi-Race Annecy', link: 'https://www.maxi-race.org/'
-        },
-
-        {
             id: 'hardloop-trail', sec: 'sport', name: 'Hardloop Trail d’Annecy', label: 'Les Glaisins, tout près du campus', months: [4],
             cover: { color: '#19b8e0', ink: 'light', icon: 'run' },
             desc: 'Organisé par des clubs annéciens, ce trail part du complexe sportif des Glaisins, à Annecy-le-Vieux, tout près du campus. Les parcours montent dans les sentiers avec de beaux points de vue sur le lac. Il y a un format pour les débutants comme pour les coureurs confirmés, et des courses pour les enfants.',
@@ -194,42 +183,6 @@ window.ACTIVITES = {
             lists: { 'Les parcours (édition 2026, ils peuvent évoluer)': ['Le Baret : environ 37 km, 2 400 m de dénivelé positif', 'Le Veyrier : environ 23 km, plus de 1 200 m de dénivelé positif', 'Courses plus courtes : environ 10 km et City Trail Duo à deux', 'Courses jeunes le samedi'] },
             tipLabel: 'À savoir', tip: 'Édition 2026 : environ 55 € pour le Baret et 40 € pour le Veyrier. Les formats et les prix changent chaque année.',
             lat: 45.9167, lon: 6.1478, gmaps: 'Complexe sportif des Glaisins, Annecy-le-Vieux', link: 'https://www.trailannecy.fr/'
-        },
-
-        {
-            id: 'marathon-lac', sec: 'sport', name: 'Marathon du Lac d’Annecy', label: '5 km, 10 km, semi ou marathon', months: [4],
-            cover: { color: '#b8f56a', ink: 'dark', icon: 'run' },
-            desc: 'Le Brooks Marathon du lac d’Annecy se court sur deux jours, avec des distances pour tous les niveaux : 5 km, 10 km, semi-marathon et marathon. Le départ et l’arrivée sont au Pâquier, au bord du lac : un cadre idéal pour une première course.',
-            facts: [['Prochaine édition', 'Les 24 et 25 avril 2027 (46e édition)'], ['Lieu', 'Le Pâquier, Annecy'], ['Distances', '5 km, 10 km, semi-marathon et marathon']],
-            tipLabel: 'Notre conseil', tip: 'Le 5 km et le 10 km sont parfaits pour tester ta forme. Inscris-toi tôt : les prix augmentent près de la date.',
-            lat: 45.89728, lon: 6.14170, gmaps: 'Le Pâquier, Annecy', link: 'https://www.marathondulacannecy.fr/'
-        },
-
-        {
-            id: 'fc-annecy', sec: 'sport', name: 'FC Annecy', label: 'Du football en Ligue 2', months: [5, 9, 10, 12],
-            cover: { color: '#e11d48', ink: 'light', icon: 'football' },
-            desc: 'Le FC Annecy joue en Ligue 2 BKT au Parc des Sports. C’est une sortie sportive abordable pour une soirée entre amis, avec une ambiance de stade familiale.',
-            facts: [['Adresse', 'Parc des Sports, 1 rue Baron Pierre de Coubertin, 74000 Annecy'], ['Saison 2026-2027', 'Matchs à domicile d’août à mai, calendrier sur le site du club'], ['Billets', 'À partir de 10 € environ, selon le match et la place'], ['Accès', 'Bus lignes 5 ou 12, ou Rythmo 2']],
-            tipLabel: 'À savoir', tip: 'Les prix varient selon l’adversaire et la tribune : regarde la billetterie officielle, et demande s’il existe un tarif jeune ou étudiant.',
-            lat: 45.9115, lon: 6.1297, gmaps: 'Parc des Sports, 1 rue Baron Pierre de Coubertin, Annecy', link: 'https://www.fc-annecy.fr/'
-        },
-
-        {
-            id: 'baar-rugby', sec: 'sport', name: 'BAAR Rugby', label: 'Le rugby annécien', months: [3, 9, 11],
-            cover: { color: '#c9742e', ink: 'light', icon: 'rugby' },
-            desc: 'Le BAAR (Bassin Annecy Aravis Rugby) réunit les clubs annéciens de rugby. L’équipe première joue en Fédérale 1. Tu peux venir voir un match, ou même t’inscrire pour jouer, en compétition ou en loisir (touch rugby).',
-            facts: [['Niveau', 'Équipe première en Fédérale 1'], ['Lieu', 'Annecy-le-Vieux (stade du Pré d’Avril)'], ['Saison', 'De septembre à mai environ']],
-            tipLabel: 'À savoir', tip: 'Pour les horaires de match et les inscriptions, regarde le site du club ou ses réseaux sociaux.',
-            lat: 45.9205, lon: 6.1485, gmaps: 'Rugby Club Annecy-le-Vieux, Pré d’Avril, Annecy-le-Vieux', link: 'https://www.baarannecy.com/'
-        },
-
-        {
-            id: 'annecy-hockey', sec: 'sport', name: 'Annecy Hockey Club', label: 'Les Chevaliers du Lac', months: [1, 2, 10, 11],
-            cover: { color: '#19b8e0', ink: 'light', icon: 'hockey' },
-            desc: 'Fondé en 1972, l’Annecy Hockey Club, surnommé les « Chevaliers du Lac », joue ses matchs à la patinoire Jean Régis. Il a été plusieurs fois champion de France de Division 2. Une soirée de hockey, c’est de l’ambiance garantie, en général à petit prix.',
-            facts: [['Lieu', 'Patinoire Jean Régis, 90 chemin des Fins Nord, 74000 Annecy'], ['Niveau', 'Équipe première en Division 2'], ['Saison', 'D’automne au début du printemps']],
-            tipLabel: 'À savoir', tip: 'Les matchs peuvent annuler des séances de patinage public : vérifie le calendrier du club.',
-            lat: 45.92099, lon: 6.12158, gmaps: 'Patinoire Jean Régis, 90 chemin des Fins Nord, Annecy', link: 'https://www.annecy-hockey.com/'
         },
 
         {
