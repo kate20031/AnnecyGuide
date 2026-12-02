@@ -97,6 +97,8 @@
       var h = body.parentNode.querySelector(':scope > h2');
       if (h) h.textContent = s.title;
       var items = A.items.filter(function (it) { return it.sec === s.id; });
+      /* Les festivals sont rangés dans l'ordre de l'année (premier mois de chaque événement) */
+      if (s.id === 'festivals') items.sort(function (a, b) { return ((a.months || [13])[0]) - ((b.months || [13])[0]); });
       body.innerHTML = (s.sub ? '<p class="sub">' + esc(s.sub) + '</p>' : '') +
         (s.note ? '<p class="sec-note">' + esc(s.note) + '</p>' : '') +
         '<div class="tiles">' + items.map(tile).join('') + '</div>';
