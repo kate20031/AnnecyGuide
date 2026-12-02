@@ -49,7 +49,45 @@
   function tile(it) {
     var c = it.cover || {};
     window.GUIDE.addDetail('act:' + it.id, function () { return card(it); });
-    return window.GUIDE.tileHTML({ key: 'act:' + it.id, title: it.name, color: c.color || '#2f5d50', ink: c.ink, img: c.img, pos: c.pos, fit: c.fit, icon: c.icon, free: it.free });
+    var G = window.GUIDE, near = G && it.lat ? G.km(G.campus, it) < 3 : false;
+    return '<div class="act-cell" data-free="' + (it.free ? 1 : 0) + '" data-near="' + (near ? 1 : 0) + '">' +
+      G.tileHTML({ key: 'act:' + it.id, title: it.name, color: c.color || '#2f5d50', ink: c.ink, img: c.img, pos: c.pos, fit: c.fit, icon: c.icon, free: it.free }) + '</div>';
+  }
+
+  /* ---------- « Au fil de l'année » : filtres + calendrier des mois ---------- */
+  var MOIS = ['Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin', 'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre'];
+  function yearHTML() {
+    var now = new Date().getMonth() + 1;
+    var filters = '<div class="act-filters" role="group" aria-label="Filtrer les activités">' +
+      '<span>Filtrer</span>' +
+      '<button type="button" class="chip" data-af="all" aria-pressed="true">Tout</button>' +
+      '<button type="button" class="chip" data-af="free" aria-pressed="false">Gratuit</button>' +
+      '<button type="button" class="chip" data-af="near" aria-pressed="false">À moins de 3 km du campus</button>' +
+      '<span class="act-count" aria-live="polite"></span></div>';
+    var cal = '<div class="cal">' + MOIS.map(function (m, i) {
+      var n = i + 1, its = A.items.filter(function (it) { return (it.months || []).indexOf(n) >= 0; });
+      return '<div class="cal-m' + (n === now ? ' now' : '') + (its.length ? '' : ' empty') + '"><b>' + m + (n === now ? ' <em>ce mois-ci</em>' : '') + '</b>' +
+        (its.length ? its.map(function (it) { return '<button type="button" class="cal-chip" data-open="act:' + it.id + '">' + esc(it.name) + '</button>'; }).join('')
+                    : '<span class="cal-none">Profite des cinémas, des musées et des spectacles</span>') + '</div>';
+    }).join('') + '</div>';
+    return '<p class="sub">Les festivals, la plage, le vélo ou le ski : ce que tu peux faire selon le mois. Clique sur une activité pour voir sa fiche.</p>' + filters + cal;
+  }
+  function applyFilter(root, f) {
+    var shown = 0;
+    root.querySelectorAll('.act-cell').forEach(function (c) {
+      var ok = f === 'all' || c.dataset[f] === '1';
+      c.hidden = !ok; if (ok) shown++;
+    });
+    root.querySelectorAll('.sections > .sec').forEach(function (sec) {
+      var cells = sec.querySelectorAll('.act-cell');
+      if (!cells.length) return;
+      var any = [].some.call(cells, function (c) { return !c.hidden; });
+      var msg = sec.querySelector('.act-none');
+      if (!msg) { msg = document.createElement('p'); msg.className = 'act-none'; msg.textContent = 'Aucune activité de cette rubrique pour ce filtre.'; sec.querySelector('.tiles').after(msg); }
+      msg.hidden = any;
+    });
+    var cnt = root.querySelector('.act-count');
+    if (cnt) cnt.textContent = shown + (shown > 1 ? ' activités' : ' activité');
   }
 
   window.renderActivites = function (bodies) {
@@ -63,6 +101,23 @@
         (s.note ? '<p class="sec-note">' + esc(s.note) + '</p>' : '') +
         '<div class="tiles">' + items.map(tile).join('') + '</div>';
     });
+    if (bodies.annee) {
+      var ha = bodies.annee.parentNode.querySelector(':scope > h2');
+      if (ha) ha.textContent = 'Au fil de l’année';
+      bodies.annee.innerHTML = yearHTML();
+      var page = bodies.annee.closest('.page') || document;
+      bodies.annee.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-af]');
+        if (b) {
+          bodies.annee.querySelectorAll('[data-af]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+          applyFilter(page, b.dataset.af);
+          return;
+        }
+        var c = e.target.closest('.cal-chip');
+        if (c) { var t = page.querySelector('.tile[data-detail="' + c.dataset.open + '"]'); if (t) t.click(); }
+      });
+      setTimeout(function () { applyFilter(page, 'all'); }, 0);
+    }
     if (bodies.conseils) {
       var h = bodies.conseils.parentNode.querySelector(':scope > h2');
       if (h) h.textContent = 'Nos conseils pour les étudiants';

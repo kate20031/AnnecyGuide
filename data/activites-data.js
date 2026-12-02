@@ -12,6 +12,7 @@
      lat, lon position sur la carte (pour « Voir sur la carte »)
      gmaps    recherche Google Maps (pour « Photos sur Google Maps »)
      link     site officiel
+     months   mois de l'année (1 = janvier) pour le calendrier « Au fil de l'année »
    ===================================================================== */
 
 window.ACTIVITES = {
@@ -21,28 +22,29 @@ window.ACTIVITES = {
       note: 'Les affiches présentées sont celles de la dernière édition.' },
     { id: 'cinemas',    title: 'Écran noir, popcorn et petit budget : les cinémas' },
     { id: 'sport',      title: 'Glisse, vol et grand air : le sport à Annecy' },
-    { id: 'table',      title: 'Une table avec vue : les restos pour les grandes occasions' },
+    { id: 'nature',     title: 'Lac et montagne : les sorties nature',
+      sub: 'Se baigner, pédaler, randonner ou skier : Annecy est entourée de nature, souvent à petit prix ou gratuitement.' },
     { id: 'chateaux',   title: 'Remonter le temps : châteaux et vieille ville' },
     { id: 'spectacles', title: 'Spectacles et expos : la scène culturelle' }
   ],
 
   items: [
     /* ---------- 1. Festivals ---------- */
-    { id: 'high-five', sec: 'festivals', name: 'High Five Festival',
+    { id: 'high-five', sec: 'festivals', name: 'High Five Festival', months: [9, 10],
       cover: { color: '#8b5cf6', ink: 'light', img: 'images/activites/high-five.jpg', pos: 'center 30%', credit: 'Affiche de la dernière édition', url: 'https://highfive-festival.com/' },
       desc: 'Le High Five Festival est un rendez-vous incontournable pour les passionnés de ski, de snowboard et de culture montagnarde. Au programme : projections de films, rencontres avec des sportifs, conférences, concerts et animations. C’est une excellente sortie à faire entre amis.',
       facts: [['Période', 'Généralement fin septembre ou début octobre, sur un week-end'], ['Lieu', 'Différents espaces à Annecy, notamment le cinéma Pathé et le village du festival'], ['Tarifs', 'Variables selon les projections, les activités et les pass']],
       lat: 45.90341, lon: 6.12337, mapNote: 'Lieu principal : cinéma Pathé', gmaps: 'Pathé Annecy, 7 avenue de Brogny, Annecy',
       link: 'https://highfive-festival.com/' },
 
-    { id: 'retour-alpages', sec: 'festivals', name: 'Retour des alpages', label: 'La fête des troupeaux',
+    { id: 'retour-alpages', sec: 'festivals', name: 'Retour des alpages', months: [10], label: 'La fête des troupeaux',
       cover: { color: '#ff7a1a', ink: 'light', img: 'images/activites/retour-alpages.jpg', pos: 'center 30%' }, free: true,
       desc: 'Cette fête traditionnelle célèbre la descente des troupeaux des montagnes après l’été. Les rues de la vieille ville accueillent des vaches, des moutons, des artisans, des musiciens et des groupes folkloriques. On peut également découvrir les spécialités gastronomiques de la région et les anciens métiers savoyards.',
       facts: [['Période', 'Généralement le deuxième samedi d’octobre'], ['Lieu', 'Vieille ville d’Annecy, notamment les rues piétonnes du centre historique'], ['Tarif', 'Entièrement gratuit']],
       lat: 45.89840, lon: 6.12489, gmaps: 'Rue Sainte-Claire, Annecy',
       link: 'https://en.lac-annecy.com/event/retour-des-alpages-annecy/' },
 
-    { id: 'momiji', sec: 'festivals', name: 'Momiji', label: 'Spectacle à l’Auditorium de Seynod',
+    { id: 'momiji', sec: 'festivals', name: 'Momiji', months: [10], label: 'Spectacle à l’Auditorium de Seynod',
       cover: { color: '#ef3b3b', ink: 'light', img: 'images/activites/momiji.jpg', pos: 'center 42%', credit: 'Affiche de la dernière édition', url: 'https://www.auditoriumseynod.com/theme/momiji-28032/?lang=fr' },
       desc: 'Momiji est un événement consacré à la culture et au cinéma d’animation japonais. Pendant un week-end, les visiteurs peuvent découvrir des films d’animation, des classiques japonais, des séances spéciales et participer à différents ateliers : dessin manga, origami, mini-jardins zen et activités culturelles japonaises. C’est une activité originale pour les amateurs de mangas et de culture japonaise.',
       facts: [['Période', 'Généralement en octobre, autour des vacances scolaires d’automne'], ['Lieu', 'Auditorium de Seynod, 1 place de l’Hôtel-de-Ville, 74600 Annecy'], ['Accès', 'Accessible en bus depuis le centre-ville']],
@@ -50,7 +52,7 @@ window.ACTIVITES = {
       lat: 45.88871, lon: 6.10201, gmaps: 'Auditorium de Seynod, Annecy',
       link: 'https://www.auditoriumseynod.com/theme/momiji-28032/?lang=fr' },
 
-    { id: 'annecy-festival', sec: 'festivals', name: 'Annecy Festival', label: 'Le festival international du cinéma d’animation',
+    { id: 'annecy-festival', sec: 'festivals', name: 'Annecy Festival', months: [6], label: 'Le festival international du cinéma d’animation',
       cover: { color: '#19b8e0', ink: 'light', img: 'images/activites/annecy-festival-affiche.jpg', pos: 'center 24%', credit: 'Affiche de la dernière édition', url: 'https://www.annecyfestival.com/' },
       desc: 'Le Festival international du film d’animation d’Annecy est l’un des plus grands festivals d’animation au monde. Il accueille des réalisateurs, des étudiants, des studios et des passionnés venus de nombreux pays. Pendant une semaine, la ville propose des projections de films, des avant-premières, des expositions, des rencontres avec des professionnels et des projections en plein air. C’est un événement particulièrement intéressant pour les étudiants passionnés de cinéma, de dessin et de création numérique.',
       facts: [['Période', 'Généralement en juin, pendant environ une semaine'], ['Lieu', 'Plusieurs endroits à Annecy, notamment Bonlieu, le cinéma Pathé, la salle Pierre Lamy et le Pâquier pour certaines projections en plein air']],
@@ -97,17 +99,40 @@ window.ACTIVITES = {
       lat: 45.80846, lon: 6.24475, gmaps: 'Col de la Forclaz, Talloires-Montmin',
       link: 'https://www.getyourguide.com/annecy-l1315/paragliding-flight-over-lake-annecy-talloires-t989989/' },
 
-    /* ---------- 4. Table avec vue ---------- */
-    { id: 'balcon-du-lac', sec: 'table', name: 'Le Balcon du Lac', label: 'Col de la Forclaz',
-      cover: { color: '#b8f56a', ink: 'dark', img: 'images/activites/balcon-du-lac.jpg', pos: 'center 55%' },
-      desc: 'Situé au col de la Forclaz, à environ 1 157 mètres d’altitude, Le Balcon du Lac est un restaurant-brasserie qui offre une vue panoramique sur le lac d’Annecy et les montagnes environnantes. Il propose une cuisine traditionnelle française et des spécialités savoyardes, notamment des plats à base de fromage. Sa grande terrasse permet également d’observer les parapentistes qui décollent à proximité. C’est une belle adresse pour un déjeuner en famille ou un repas entre amis dans un cadre exceptionnel.',
-      facts: [['Adresse', '2299 route de Talloires, Col de la Forclaz, 74210 Talloires-Montmin'], ['Budget indicatif', 'Environ 20 à 40 € par personne, selon les plats et les boissons'], ['Téléphone', '04 50 60 70 24']],
-      lists: {
-        'Période d’ouverture': ['Haute saison (mai à septembre) : tous les jours, midi et soir', 'Basse saison (octobre à avril) : horaires plus limités, à vérifier avant de venir'],
-        'Conseils pratiques': ['Réservez une table à l’avance, surtout le week-end et pendant les vacances', 'Demandez une table en terrasse pour profiter pleinement de la vue', 'Prévoyez une voiture : le restaurant se trouve à environ 25 minutes d’Annecy', 'Évitez de compter sur un taxi pour le retour tard le soir ; prévoyez votre transport à l’avance', 'Consultez les horaires avant de partir, car ils changent selon la saison']
-      },
-      lat: 45.80826, lon: 6.24450, gmaps: 'Le Balcon du Lac, Col de la Forclaz, Talloires-Montmin',
-      link: 'https://savoie-mont-blanc.com/en/restaurants/le-balcon-du-lac-122903' },
+    /* ---------- 4. Lac et montagne ---------- */
+    { id: 'albigny', sec: 'nature', name: 'Plage d’Albigny', label: 'La plage gratuite près du campus', months: [7, 8],
+      cover: { color: '#19b8e0', ink: 'light', img: 'images/activites/albigny.jpg', credit: 'Guilhem Vellut, CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Plage_d%27Albigny_@_Annecy.jpg', pos: 'center 60%' }, free: true,
+      desc: 'À Annecy-le-Vieux, tout près du campus, la plage d’Albigny est l’une des seules plages gratuites d’Annecy, avec celle des Marquisats. Pelouse, vue sur les montagnes et accès direct au lac : parfait pour se baigner, pique-niquer ou se retrouver entre amis après les cours.',
+      facts: [['Adresse', 'Avenue du Petit Port, 74940 Annecy-le-Vieux'], ['Tarif', 'Gratuit'], ['Baignade surveillée', 'En juillet et en août, généralement de 11 h à 19 h'], ['Sur place', 'Douches, toilettes, restauration à proximité et piste cyclable']],
+      tipLabel: 'À savoir', tip: 'Les dates et les horaires de surveillance changent chaque année : vérifie sur le site de la ville avant d’y aller.',
+      lat: 45.90464, lon: 6.14627, gmaps: 'Plage d’Albigny, Annecy-le-Vieux',
+      link: 'https://www.annecy-ville.fr/plage-d-albigny/' },
+
+    { id: 'velo-lac', sec: 'nature', name: 'Le tour du lac à vélo', label: 'Une boucle d’environ 40 km', months: [4, 5, 6, 7, 8, 9, 10],
+      cover: { color: '#b8f56a', ink: 'dark', img: 'images/activites/velo-lac.jpg', credit: 'Florian Pépellin, CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Caf%C3%A9_cycliste_Gare_de_Duingt_et_piste_cyclable_(avril_2023).JPG', pos: 'center 60%' }, free: true,
+      desc: ['Sur la rive ouest, une voie verte construite sur l’ancienne voie ferrée longe le lac jusqu’au bout du lac : près de 33 km réservés aux vélos et aux piétons, larges et bien sécurisés, avec de l’eau et des toilettes en chemin.',
+             'Le tour complet du lac fait environ 40 km, avec une montée à Talloires. Compte 2 h 30 à 3 h en prenant ton temps, pauses comprises.'],
+      facts: [['Départ conseillé', 'Les Marquisats, à Annecy'], ['Distance', 'Environ 40 km pour la boucle complète'], ['Durée', 'Environ 2 h 30 à 3 h à un rythme tranquille'], ['Tarif', 'Gratuit : il te faut juste un vélo']],
+      tipLabel: 'Notre conseil', tip: 'Regarde la carte des pistes cyclables du SILA avant de partir : elle montre le parcours et les services.',
+      lat: 45.89268, lon: 6.13729, gmaps: 'Voie verte du lac d’Annecy, Les Marquisats, Annecy', mapNote: 'Point de départ conseillé : les Marquisats.',
+      link: 'https://www.sila.fr/wp-content/uploads/2026/06/Depliant-Piste-cyclable-Annecy-2026.pdf' },
+
+    { id: 'semnoz', sec: 'nature', name: 'Le Semnoz', label: 'La montagne d’Annecy, été comme hiver', months: [1, 2, 3, 7, 8, 12],
+      cover: { color: '#8b5cf6', ink: 'light', img: 'images/activites/semnoz.jpg', credit: 'Guilhem Vellut, CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Cr%C3%AAt_de_Ch%C3%A2tillon_@_Plateau_du_Semnoz_(51749501224).jpg', pos: 'center 55%' },
+      desc: ['Le Semnoz est la montagne qui domine Annecy. En été, on y randonne : le sentier du Crêt de l’Aigle est facile, avec une belle vue. En hiver, c’est une petite station de ski alpin et de ski nordique, avec environ 35 km de pistes de fond.',
+             'Un bus Sibra monte au Semnoz depuis la gare routière d’Annecy pendant l’été et pendant la saison de ski.'],
+      facts: [['Lieu', 'Crêt de Châtillon, au sud d’Annecy'], ['En été', 'Randonnée, par exemple le sentier du Crêt de l’Aigle'], ['En hiver', 'Ski alpin et ski nordique (environ 35 km de pistes)'], ['Accès', 'Bus Sibra en été et pendant la saison de ski']],
+      tipLabel: 'À savoir', tip: 'Les dates et les tarifs du bus changent chaque saison : vérifie sur le site de Sibra avant de partir.',
+      lat: 45.79766, lon: 6.10716, gmaps: 'Semnoz, Crêt de Châtillon, Annecy',
+      link: 'https://en.lac-annecy.com/webzine/mount-semnoz' },
+
+    { id: 'gorges-fier', sec: 'nature', name: 'Les Gorges du Fier', label: 'Une balade à flanc de falaise', months: [3, 4, 5, 6, 7, 8, 9, 10],
+      cover: { color: '#ff7a1a', ink: 'light', img: 'images/activites/gorges-fier.jpg', credit: 'Tiia Monto, CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Gorges_du_Fier_3.jpg', pos: 'center 40%' },
+      desc: 'À Lovagny, à une dizaine de kilomètres d’Annecy, une passerelle accrochée à la falaise suit la rivière du Fier au fond d’un canyon très étroit. Une visite courte et impressionnante, idéale pour une après-midi ou quand ta famille vient te voir.',
+      facts: [['Adresse', 'Gorges du Fier, 74330 Lovagny'], ['Tarif', '6 € (à partir de 16 ans)'], ['Saison', 'De mi-mars à mi-octobre, fermé en hiver'], ['Horaires', 'Au printemps et en automne : 9 h 30 – 18 h 15, dernière entrée à 17 h 15'], ['Téléphone', '04 50 46 23 07']],
+      tipLabel: 'À savoir', tip: 'Le site est fermé en hiver : vérifie les dates d’ouverture avant d’y aller.',
+      lat: 45.89627, lon: 6.04272, gmaps: 'Gorges du Fier, Lovagny',
+      link: 'https://en.lac-annecy.com/equipment/les-gorges-du-fier-lovagny' },
 
     /* ---------- 5. Châteaux et vieille ville ---------- */
     { id: 'chateau-annecy', sec: 'chateaux', name: 'Musée-Château d’Annecy',
