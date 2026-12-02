@@ -176,24 +176,28 @@ window.ACTIVITES = {
         },
 
         {
-            id: 'hardloop-trail', sec: 'sport', name: 'Hardloop Trail d’Annecy', label: 'Les Glaisins, tout près du campus', months: [4],
-            cover: { color: '#19b8e0', ink: 'light', icon: 'run' },
-            desc: 'Organisé par des clubs annéciens, ce trail part du complexe sportif des Glaisins, à Annecy-le-Vieux, tout près du campus. Les parcours montent dans les sentiers avec de beaux points de vue sur le lac. Il y a un format pour les débutants comme pour les coureurs confirmés, et des courses pour les enfants.',
-            facts: [['Prochaine édition', 'Début avril 2027 (week-end du 10-11 avril annoncé, à confirmer)'], ['Départ', 'Complexe sportif des Glaisins, Annecy-le-Vieux'], ['Inscription', 'En ligne, avec licence ou certificat médical / questionnaire de santé']],
-            lists: { 'Les parcours (édition 2026, ils peuvent évoluer)': ['Le Baret : environ 37 km, 2 400 m de dénivelé positif', 'Le Veyrier : environ 23 km, plus de 1 200 m de dénivelé positif', 'Courses plus courtes : environ 10 km et City Trail Duo à deux', 'Courses jeunes le samedi'] },
-            tipLabel: 'À savoir', tip: 'Édition 2026 : environ 55 € pour le Baret et 40 € pour le Veyrier. Les formats et les prix changent chaque année.',
-            lat: 45.9167, lon: 6.1478, gmaps: 'Complexe sportif des Glaisins, Annecy-le-Vieux', link: 'https://www.trailannecy.fr/'
+            id: 'running', sec: 'sport', name: 'Running', label: 'Trois courses autour du lac', months: [4, 5],
+            cover: { color: '#ff7a1a', ink: 'light', icon: 'run' },
+            desc: 'Annecy est une terre de running. Trois grandes courses permettent de courir autour du lac ou dans la montagne, en solo, en relais ou à deux, avec des distances pour les débutants comme pour les traileurs expérimentés.',
+            facts: [['Maxi-Race', 'Trail autour du lac. Prochaine édition : du 28 au 30 mai 2027'], ['Hardloop Trail d’Annecy Les Glaisins', 'Une course plus locale, au départ des Glaisins, près du campus. Début avril'], ['Brooks Marathon du lac d’Annecy', 'Course sur route sur deux jours. Prochaine édition : les 24 et 25 avril 2027']],
+            lists: {
+                'Maxi-Race : 4 distances, en solo ou en relais': ['Le Quart du Tour du Lac : environ 20 km, départ du Semnoz, avec plus de dénivelé négatif que positif', 'Le Demi Tour du Lac : 55 km, départ de Doussard, jusqu’à 1 650 m d’altitude', 'Le Tour du Lac : 100 km et 5 400 m de dénivelé positif, l’expérience complète', 'Arrivée à Annecy'],
+                'Hardloop Trail d’Annecy Les Glaisins': ['Le Baret : 43 km et 2 800 m de dénivelé positif', 'Le Veyrier : 23 km et 1 400 m de dénivelé positif', 'Le Roro Pignon : 13,5 km et 450 m de dénivelé positif', 'Le Duo : 10 km et 350 m de dénivelé positif, pour courir avec un ami'],
+                'Brooks Marathon du lac d’Annecy': ['5 km, 10 km, semi-marathon ou marathon', 'Deux jours de course sur route autour du lac', 'Départ et arrivée du côté du Pâquier']
+            },
+            tipLabel: 'À savoir', tip: 'Les distances, les dates et les prix changent chaque année : vérifie sur les sites officiels maxi-race.org, trailannecy.fr et marathondulacannecy.fr. Inscris-toi tôt.',
+            lat: 45.89728, lon: 6.14170, gmaps: 'Le Pâquier, Annecy', mapNote: 'Départ et arrivée du marathon : Le Pâquier',
+            link: 'https://www.maxi-race.org/'
         },
 
         {
-            id: 'ski-stations', sec: 'sport', name: 'Ski autour d’Annecy', label: 'Semnoz, La Clusaz, Le Grand-Bornand', months: [12, 1, 2, 3],
-            cover: { color: '#8b5cf6', ink: 'light', icon: 'ski' },
-            desc: ['On peut skier à la journée depuis Annecy. Le Semnoz, à moins de 25 minutes, est la plus petite et la plus économique des stations. La Clusaz et Le Grand-Bornand, à environ 40 minutes, sont de grandes stations avec beaucoup plus de pistes.',
-                'Sans voiture, les bus de la ligne 62/63 partent de la gare routière d’Annecy. Les forfaits « ski + bus » sont souvent plus avantageux que de payer les deux séparément.'],
-            facts: [['Semnoz', 'Environ 25 min d’Annecy. Forfait journée : environ 16 € (tarif d’une ancienne saison). Navette Sibra : 1,50 € le trajet'], ['La Clusaz', 'Environ 40 min. Étudiants : 49,50 € par jour avec l’abonnement Liberté (au lieu de 54,50 €), ou 35 € le forfait « ski + bus » depuis Annecy'], ['Le Grand-Bornand', 'Environ 40 min. Offre « ski + bus » depuis Annecy : environ 42 € la saison dernière'], ['Saison', 'Ouvertures prévues début à mi-décembre 2026, fermetures en avril 2027']],
-            lists: { 'Pour y aller sans voiture': ['Bus 62/63 depuis la gare routière d’Annecy vers La Clusaz et Le Grand-Bornand', 'Bus Sibra en hiver vers le Semnoz', 'Forfait « ski + bus » : à acheter dans le bus, puis à présenter à la caisse'] },
-            tipLabel: 'À vérifier', tip: 'Les prix et les dates de la saison 2026-2027 ne sont pas tous confirmés : regarde les sites des stations avant d’y aller. Pour le ski de fond, le plateau des Glières est à environ 40 minutes.',
-            lat: 45.9046, lon: 6.4237, gmaps: 'La Clusaz, gare routière', mapNote: 'Exemple : La Clusaz', link: 'https://forfait.laclusaz.com/fr/offre-etudiant'
+            id: 'football', sec: 'sport', name: 'Football', label: 'FC Annecy, Ligue 2 BKT', months: [9, 10, 11],
+            cover: { color: '#e11d48', ink: 'light', icon: 'football' },
+            desc: 'Si tu es passionné de football, ou si tu veux simplement profiter d’un spectacle sportif, va au Parc des Sports assister à un match du FC Annecy. Le club joue en Ligue 2 BKT : tu peux voir de bonnes équipes et de bonnes actions.',
+            facts: [['Lieu', 'Parc des Sports, 1 rue Baron Pierre de Coubertin, 74000 Annecy'], ['Billets', 'À partir de 10 € pour un match de saison régulière'], ['Accès en bus', 'Lignes 5, 12 ou Rythmo 2']],
+            tipLabel: 'À savoir', tip: 'Les prix changent selon le match et la place : regarde la billetterie sur le site officiel du club.',
+            lat: 45.9115, lon: 6.1297, gmaps: 'Parc des Sports, 1 rue Baron Pierre de Coubertin, Annecy',
+            link: 'https://www.fc-annecy.fr/'
         },
 
         /* ---------- 4. Lac et montagne ---------- */
