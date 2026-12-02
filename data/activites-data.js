@@ -24,7 +24,10 @@ window.ACTIVITES = {
     { id: 'sport',      title: 'Glisse, vol et grand air : le sport à Annecy' },
     { id: 'nature',     title: 'Lac et montagne : les sorties nature',
       sub: 'Se baigner, pédaler, randonner ou skier : Annecy est entourée de nature, souvent à petit prix ou gratuitement.' },
-    { id: 'chateaux',   title: 'Remonter le temps : châteaux et vieille ville' },
+    { id: 'pass',       title: 'Pass et réductions étudiants',
+      sub: 'Avec ta carte étudiante, beaucoup de sorties coûtent moins cher. Garde-la toujours sur toi !' },
+    { id: 'chateaux',   title: 'Remonter le temps : châteaux et vieille ville',
+      sub: 'Le château, le palais de l’Île, le marché et les jardins au bord du lac.' },
     { id: 'spectacles', title: 'Spectacles et expos : la scène culturelle' }
   ],
 
@@ -173,6 +176,54 @@ window.ACTIVITES = {
       lat: 45.89627, lon: 6.04272, gmaps: 'Gorges du Fier, Lovagny',
       link: 'https://en.lac-annecy.com/equipment/les-gorges-du-fier-lovagny' },
 
+    { id: 'mont-veyrier', sec: 'nature', name: 'Le Mont Veyrier', label: 'La rando avec vue sur le lac', months: [5, 6, 7, 8, 9, 10],
+      cover: { color: '#19b8e0', ink: 'light', img: 'images/activites/mont-veyrier.jpg', credit: 'Guilhem Vellut, CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Mont_Veyrier_@_Annecy_(50933099361).jpg', pos: 'center 45%' }, free: true,
+      desc: 'Juste au-dessus d’Annecy-le-Vieux, le Mont Veyrier et le Mont Baron offrent l’une des plus belles vues sur le lac et les montagnes. C’est une vraie randonnée, avec du dénivelé, à faire par beau temps.',
+      facts: [['Départ', 'Annecy-le-Vieux (parking du Petit Port) ou, pour une version plus courte, le parking du Pré Vernet'], ['Durée', 'Environ 4 h à 4 h 30 pour la boucle depuis Annecy-le-Vieux (environ 1 100 m de dénivelé). Environ 3 h 30 depuis le Pré Vernet'], ['Tarif', 'Gratuit']],
+      tipLabel: 'À savoir', tip: 'Le chemin peut être glissant après la pluie et la fin est technique : prends de bonnes chaussures et assez d’eau.',
+      lat: 45.90062, lon: 6.18262, gmaps: 'Mont Veyrier, Annecy',
+      link: 'https://www.haute-savoie-tourisme.org/index.php/5639100-boucle-du-mont-veyrier' },
+
+    { id: 'cascade-angon', sec: 'nature', name: 'Cascade d’Angon', label: 'Une cascade près de Talloires', months: [5, 6, 7, 8, 9],
+      cover: { color: '#ff7a1a', ink: 'light', img: 'images/activites/cascade-angon.jpg', credit: 'Aupiano, CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Cascade_d%27Angon_2.jpg', pos: 'center 40%' }, free: true,
+      desc: 'Près de Talloires, cette cascade d’une soixantaine de mètres tombe dans un petit canyon. L’accès est libre et gratuit, et la fin du chemin se fait à pied.',
+      facts: [['Lieu', 'Angon, Talloires-Montmin'], ['Marche', 'Environ 1 h 15 à 3 h selon le point de départ. Plus facile depuis Vérel, au-dessus de la cascade'], ['En bus', 'Ligne 60 depuis Annecy jusqu’à Angon, le long du lac'], ['Tarif', 'Gratuit']],
+      tipLabel: 'À savoir', tip: 'Le chemin reste glissant : prends de bonnes chaussures. Juste à côté, la plage d’Angon est elle aussi gratuite.',
+      lat: 45.83393, lon: 6.22843, gmaps: 'Cascade d’Angon, Talloires',
+      link: 'https://www.tourisme-haute-savoie.com/decouvrir-les-cascades-de-haute-savoie/la-cascade-dangon/' },
+
+    /* ---------- Pass et réductions étudiants ---------- */
+    { id: 'pass-cinema', sec: 'pass', name: 'Le cinéma moins cher', label: 'Tarif étudiant et CinéPass -26 au Pathé',
+      cover: { color: '#ffe94d', ink: 'dark', img: 'images/activites/pathe.jpg', credit: 'Peter Glyn, CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Path%C3%A9_Annecy.jpg' },
+      desc: 'Au Pathé Annecy, montre ta carte étudiante : la place est beaucoup moins chère. Si tu y vas souvent, le CinéPass -26 te donne un accès illimité aux séances pour un prix fixe par mois.',
+      facts: [['Tarif étudiant', '9,90 € la place, sur justificatif (au lieu de 15,80 €)'], ['CinéPass -26', 'Séances illimitées pour les 16–25 ans, environ 18 à 19,40 € par mois'], ['Où', 'Pathé Annecy, 7 avenue de Brogny']],
+      tipLabel: 'À savoir', tip: 'Les prix changent souvent : vérifie sur le site de Pathé avant de t’abonner.',
+      lat: 45.90341, lon: 6.12337, gmaps: 'Pathé Annecy, 7 avenue de Brogny, Annecy',
+      link: 'https://www.pathe.fr/cinepass' },
+
+    { id: 'pass-bonlieu', sec: 'pass', name: 'Le théâtre à petit prix', label: 'L’abonnement réduit de Bonlieu',
+      cover: { color: '#8b5cf6', ink: 'light', img: 'images/activites/bonlieu.jpg', credit: 'Guilhem Vellut, CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Bonlieu_@_Annecy_(35501202375).jpg' },
+      desc: 'Bonlieu, la scène nationale d’Annecy, propose un abonnement réduit et un tarif de dernière minute pour les étudiants et les moins de 25 ans. Théâtre, danse, cirque, concerts : de quoi sortir souvent sans se ruiner.',
+      facts: [['Abonnement réduit', '8 € (saison 2025-2026)'], ['Dernière minute', 'Un tarif spécial juste avant le spectacle, selon les places restantes'], ['Pour qui', 'Étudiants, moins de 25 ans, demandeurs d’emploi et autres publics éligibles']],
+      tipLabel: 'À savoir', tip: 'Garde ta carte étudiante sur toi : un justificatif à jour est demandé quand tu retires tes billets.',
+      lat: 45.90187, lon: 6.12800, gmaps: 'Bonlieu Scène nationale, Annecy',
+      link: 'https://bonlieu-annecy.com/' },
+
+    { id: 'pass-bus', sec: 'pass', name: 'Le bus moins cher', label: 'L’abonnement Sibra Jeune',
+      cover: { color: '#19b8e0', ink: 'light', img: 'images/banners/gare.jpg', credit: 'Hugh Llewelyn, CC BY-SA 2.0', url: 'https://commons.wikimedia.org/wiki/File:Annecy_station_(35466633296).jpg', pos: 'center 60%' },
+      desc: 'Si tu prends souvent le bus, l’abonnement Jeune de Sibra revient bien moins cher que les tickets. Il est réservé aux étudiants de moins de 26 ans et se charge sur la carte Oùra.',
+      facts: [['Prix', 'Environ 23,60 € par mois, 59 € par trimestre ou 156 € par an (tarifs 2024)'], ['Pour qui', 'Étudiants de moins de 26 ans, avec une attestation de scolarité ou une carte étudiante'], ['Support', 'Carte Oùra, valable 5 ans']],
+      tipLabel: 'À savoir', tip: 'Vérifie les prix de cette année sur sibra.fr. Pour le train, regarde la carte illico LIBERTÉ JEUNES dans la rubrique « USMB · Vie étudiante ».',
+      lat: 45.90167, lon: 6.12139, gmaps: 'Espace Sibra, gare d’Annecy',
+      link: 'https://www.sibra.fr/' },
+
+    { id: 'pass-musees', sec: 'pass', name: 'Les musées gratuits', label: 'Le premier dimanche du mois',
+      cover: { color: '#ef3b3b', ink: 'light', img: 'images/activites/chateau.jpg', credit: 'Kemper Boyd, CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_d%27Annecy.jpg' }, free: '1er dimanche',
+      desc: 'Le Musée-Château d’Annecy est gratuit pour tout le monde le premier dimanche du mois, d’octobre à mai. Le reste du temps, il existe un tarif réduit et un tarif spécial pour les étudiants.',
+      facts: [['Gratuit', 'Le premier dimanche du mois, d’octobre à mai'], ['Tarif réduit', '3,50 € hors été, 4 € en juillet-août (plein tarif 6,50 € à 7 €)'], ['Étudiants', 'Un tarif spécial est annoncé : demande-le à l’accueil avec ta carte']],
+      lat: 45.89755, lon: 6.12619, gmaps: 'Musée-Château d’Annecy',
+      link: 'https://hautesavoiemontblanc-tourisme.com/offres/musee-chateau-dannecy-annecy-fr-5867326/' },
+
     /* ---------- 5. Châteaux et vieille ville ---------- */
     { id: 'chateau-annecy', sec: 'chateaux', name: 'Musée-Château d’Annecy',
       cover: { color: '#ffe94d', ink: 'dark', img: 'images/activites/chateau.jpg', credit: 'Kemper Boyd, CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_d%27Annecy.jpg' },
@@ -209,6 +260,21 @@ window.ACTIVITES = {
       },
       lat: 45.89858, lon: 6.12701, gmaps: 'Palais de l’Isle, 3 passage de l’Île, Annecy',
       link: 'https://musees.annecy.fr/les-3-lieux/palais-de-lile' },
+
+    { id: 'jardins-europe', sec: 'chateaux', name: 'Jardins de l’Europe', label: 'Pique-nique au bord du lac',
+      cover: { color: '#b8f56a', ink: 'dark', img: 'images/activites/jardins-europe.jpg', credit: 'Terragio67, CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Annecy_-_jardins_de_l%27Europe_d%27Annecy_-_2026-10-04_18-54-07_001.jpg', pos: 'center 55%' }, free: true,
+      desc: 'Entre l’hôtel de ville et le lac, ce grand parc ombragé est parfait pour pique-niquer, réviser ou se retrouver entre amis. Juste à côté, le Pont des Amours, construit vers 1906, enjambe le canal du Vassé et mène au Pâquier.',
+      facts: [['Lieu', 'Entre l’hôtel de ville et le lac, Annecy'], ['Horaires', 'Ouvert à toute heure'], ['Tarif', 'Gratuit']],
+      tipLabel: 'À savoir', tip: 'La Ville rénove le parc : une partie peut être en travaux.',
+      lat: 45.89924, lon: 6.13133, gmaps: 'Jardins de l’Europe, Annecy',
+      link: 'https://www.annecy-ville.fr/jardins-europe' },
+
+    { id: 'marche', sec: 'chateaux', name: 'Marché de la vieille ville', label: 'Mardi, vendredi et dimanche matin',
+      cover: { color: '#ffe94d', ink: 'dark', img: 'images/activites/marche.jpg', credit: 'Guilhem Vellut, CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:%22Very_Important_Paysan%22_@_Annecy_(7898386028).jpg', pos: 'center 40%' }, free: 'Entrée libre',
+      desc: 'Trois matins par semaine, toute l’année, les étals de fruits, de légumes, de fromages et de produits savoyards s’installent dans les rues de la vieille ville. Même sans rien acheter, c’est une jolie balade.',
+      facts: [['Jours', 'Mardi, vendredi et dimanche matin, toute l’année'], ['Horaires', 'De 6 h à 13 h (13 h 30 le dimanche), selon la Ville'], ['Lieu', 'Vieille ville, à l’angle de la rue Sainte-Claire et de la rue de la République'], ['Tarif', 'Entrée libre']],
+      lat: 45.89822, lon: 6.12385, gmaps: 'Marché de la vieille ville, rue Sainte-Claire, Annecy',
+      link: 'https://www.annecy-ville.fr/ville-annecy/les-marches-dannecy/' },
 
     /* ---------- 6. Spectacles et expos ---------- */
     { id: 'bonlieu', sec: 'spectacles', name: 'Bonlieu', label: 'Scène nationale',
