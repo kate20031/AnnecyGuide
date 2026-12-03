@@ -153,7 +153,7 @@ window.ACTIVITES = {
         /* ---------- 3. Sport ---------- */
         {
             id: 'patinoire', sec: 'sport', name: 'Patinoire d’Annecy', label: 'Patinoire Jean Régis',
-            cover: { color: '#19b8e0', ink: 'light', icon: 'skate' },
+            cover: { color: '#19b8e0', ink: 'light', img: 'images/activites/patinoire.jpg', pos: 'center 55%' },
             desc: 'La patinoire Jean Régis est une patinoire couverte ouverte toute l’année. Elle propose des séances de patinage public, des soirées à thème pendant les vacances scolaires. C’est une sortie simple et conviviale à faire entre amis, en famille ou même pour découvrir le patinage pour la première fois.',
             facts: [['Adresse', '90 chemin des Fins Nord, 74000 Annecy'], ['Période', 'Ouverte toute l’année, avec des horaires différents pendant les vacances scolaires']],
             lists: {
@@ -177,7 +177,7 @@ window.ACTIVITES = {
 
         {
             id: 'running', sec: 'sport', name: 'Running', label: 'Trois courses autour du lac', months: [4, 5],
-            cover: { color: '#ff7a1a', ink: 'light', icon: 'run' },
+            cover: { color: '#ff7a1a', ink: 'light', img: 'images/activites/running.jpg', pos: 'center 62%' },
             desc: 'Annecy est une terre de running. Trois grandes courses permettent de courir autour du lac ou dans la montagne, en solo, en relais ou à deux, avec des distances pour les débutants comme pour les traileurs expérimentés.',
             facts: [['Maxi-Race', 'Trail autour du lac. Prochaine édition : du 28 au 30 mai 2027'], ['Hardloop Trail d’Annecy Les Glaisins', 'Une course plus locale, au départ des Glaisins, près du campus. Début avril'], ['Brooks Marathon du lac d’Annecy', 'Course sur route sur deux jours. Prochaine édition : les 24 et 25 avril 2027']],
             lists: {
@@ -192,7 +192,7 @@ window.ACTIVITES = {
 
         {
             id: 'football', sec: 'sport', name: 'Football', label: 'FC Annecy, Ligue 2 BKT', months: [9, 10, 11],
-            cover: { color: '#e11d48', ink: 'light', icon: 'football' },
+            cover: { color: '#e11d48', ink: 'light', img: 'images/activites/football.jpg', pos: 'center 40%' },
             desc: 'Si tu es passionné de football, ou si tu veux simplement profiter d’un spectacle sportif, va au Parc des Sports assister à un match du FC Annecy. Le club joue en Ligue 2 BKT : tu peux voir de bonnes équipes et de bonnes actions.',
             facts: [['Lieu', 'Parc des Sports, 1 rue Baron Pierre de Coubertin, 74000 Annecy'], ['Billets', 'À partir de 10 € pour un match de saison régulière'], ['Accès en bus', 'Lignes 5, 12 ou Rythmo 2']],
             tipLabel: 'À savoir', tip: 'Les prix changent selon le match et la place : regarde la billetterie sur le site officiel du club.',
