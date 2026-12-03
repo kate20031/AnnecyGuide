@@ -185,7 +185,7 @@ window.INFOS = {
 
         {
             id: 'deplacer', title: 'Bouger moins cher',
-            banner: { img: 'images/banners/gare.jpg', caption: 'La gare d’Annecy', credit: 'Hugh Llewelyn, CC BY-SA 2.0', url: 'https://commons.wikimedia.org/wiki/File:Annecy_station_(35466633296).jpg', pos: 'center 60%' },
+            banner: { img: 'images/banners/gare.jpg', caption: 'La gare d’Annecy', credit: 'Hugh Llewelyn, CC BY-SA 2.0', url: 'https://commons.wikimedia.org/wiki/File:Annecy_station_(35466633296).jpg', pos: 'center 78%' },
             sub: 'Les cartes de réduction pour le train et les pièges à éviter.',
             stats: [['15 €', 'par an : −50 % sur les TER (moins de 26 ans)', 'train'], ['49 €', 'la Carte Avantage Jeune : −25 à −50 %', 'discount']],
             faq: [
@@ -402,6 +402,7 @@ window.INFOS.velo = [
 
     {
         id: 'libre', title: 'Le vélo en libre-service',
+        banner: { img: 'images/velo/Station_3.jpg', caption: 'Station Vélonecy 60 minutes, Annecy-le-Vieux Tilleuls', credit: '', url: '', pos: 'center 78%' },
         sub: 'Pour un trajet rapide, pas besoin de contrat : Vélonecy 60 minutes loue des vélos électriques à l’heure.',
         stats: [['30 min', 'gratuites au départ', 'clock'], ['1,50 €', 'la première heure', 'coin-euro']],
         blocks: [
@@ -412,12 +413,56 @@ window.INFOS.velo = [
                     { t: 'Où garer son vélo ?', i: 'parking', d: 'Des consignes sécurisées Vélonecy Box (20 places en libre-service, 7 j/7) existent à la gare et dans des parkings.' }
                 ]
             },
-            { type: 'tip', label: 'Bon plan', text: 'Les 30 premières minutes sont gratuites : pour un petit trajet, tu ne paies presque rien.' }
-        ]
+            { type: 'tip', label: 'Bon plan', text: 'Les 30 premières minutes sont gratuites : pour un petit trajet, tu ne paies presque rien.' },
+            {
+                type: 'links', h: 'Prix du libre-service', items: [
+                    { t: 'De 0 à 30 minutes', i: 'clock', d: ['Gratuit'] },
+                    { t: 'De 30 à 60 minutes', i: 'coin-euro', d: ['1,50 € la première heure (30 premières minutes comprises)'] },
+                    { t: 'De 60 à 70 minutes', i: 'alert-triangle', d: ['35 € au total'] },
+                    { t: 'Au-delà de 70 minutes', i: 'hourglass', d: ['3 € de plus par tranche de 10 minutes'] }
+                ]
+            },
+            { type: 'tip', label: 'Garantie 35 €', text: 'Au début de la location, une garantie de 35 € peut être bloquée sur ta carte bancaire pour garantir le paiement. Ce n’est pas un prélèvement, mais le montant peut apparaître sur ton relevé selon ta banque. Rends toujours le vélo avant 60 minutes !' },
+            {
+                type: 'steps', h: 'Mode d’emploi', items: [
+                    { t: 'Télécharger l’application', d: 'Installe l’appli gratuite « Vélonecy 60 minutes » (iOS et Android), crée ton compte et ajoute un moyen de paiement.' },
+                    { t: 'Choisir une station', d: 'Sur la carte de l’appli, repère la station la plus proche (par exemple Vignières) et vérifie qu’il reste des vélos : chaque station en a un nombre limité.' },
+                    { t: 'Scanner le QR code', d: 'Avec l’appli, scanne le QR code du vélo situé à gauche, au bout de la rangée, puis démarre la location.' },
+                    { t: 'Libérer le vélo', d: 'Après le signal sonore, appuie sur le frein gauche pour détacher doucement le vélo de la station. Ton téléphone se fixe sur le support du guidon.' },
+                    { t: 'Rendre le vélo', d: 'Rends-le dans une station Vélonecy 60 minutes (pas forcément celle du départ) : accroche-le au dernier vélo garé grâce aux aimants du guidon et de la roue arrière, puis termine la location dans l’appli.' }
+                ]
+            },
+            {
+                type: 'bullets', h: 'Bon à savoir', items: [
+                    'Il est interdit de prendre un vélo au milieu de la rangée : prends toujours celui qui est tout à gauche.',
+                    'Un seul vélo par trajet et par compte Vélonecy 60 minutes.',
+                    'Un délai d’attente de 20 minutes est demandé entre deux trajets de plus de 10 minutes.',
+                    'Le trajet doit rester dans la zone bleue indiquée dans l’application.',
+                    'Le premier vélo ne marche pas ? Signale-le avec l’icône « ? » de l’appli, puis prends le vélo suivant.',
+                    'Un problème ? Chat en direct dans l’appli, téléphone 09 74 99 47 16 ou support@velonecy60min.com.'
+                ]
+            },
+            {
+                type: 'photos', h: 'Le tutoriel dans l’application', grid: true, items: [
+                    { img: 'images/velo/tuto1.jpg', caption: 'Introduction : scanner le QR code du vélo tout à gauche', credit: 'Application Vélonecy 60 minutes', url: 'https://mobilites.grandannecy.fr/' },
+                    { img: 'images/velo/tuto2.jpg', caption: 'Ne jamais prendre un vélo au milieu de la rangée', credit: 'Application Vélonecy 60 minutes', url: 'https://mobilites.grandannecy.fr/' },
+                    { img: 'images/velo/tuto3.jpg', caption: 'Terminer le trajet avec les aimants et signaler un vélo en panne', credit: 'Application Vélonecy 60 minutes', url: 'https://mobilites.grandannecy.fr/' },
+                    { img: 'images/velo/tuto4.jpg', caption: 'Pré-autorisation de 35 € et contact du support', credit: 'Application Vélonecy 60 minutes', url: 'https://mobilites.grandannecy.fr/' }
+                ]
+            },
+            {
+                type: 'photos', h: 'Une station Vélonecy', items: [
+                    { img: 'images/velo/Station_2.jpg', caption: 'Une station avec sa borne : les vélos sont rangés en rangée, le vélo à prendre est tout à gauche', credit: '', url: '' }
+                ]
+            },
+            { type: 'linkrow', links: [['Mobilités Grand Annecy', 'https://mobilites.grandannecy.fr/'], ['Site Vélonecy', 'https://www.velonecy.com/']] }
+        ],
+        note: 'Cette formule remplace l’ancienne caution de 150 €. Les tarifs changent : vérifie sur le site officiel.'
     },
 
     {
         id: 'tarifs', title: 'Tarifs Vélonecy',
+        banner: { img: 'images/velo/Station_1.jpg', caption: 'Station Vélonecy 60 minutes, Annecy Le Vernay', credit: '', url: '', pos: 'center 78%' },
         sub: 'Les prix pour un étudiant d’un établissement du Grand Annecy.',
         blocks: [
             {
@@ -430,5 +475,128 @@ window.INFOS.velo = [
             { type: 'tip', label: 'À savoir', text: 'Le tarif étudiant est bien plus bas que le tarif plein (par exemple 100 € par an pour un vélo classique, 510 € par an pour un VAE). Un document de 2024 donnait 188 € par an pour un VAE étudiant : vérifie le prix actuel.' }
         ],
         sources: [['Brochure Vélonecy (Sibra)', 'https://www.sibra.fr/app/uploads/2026/03/VELONECY_dep_general_2025_100x180_5vol.pdf'], ['Mobilités Grand Annecy', 'https://mobilites.grandannecy.fr/location-longue-duree-velonecy-1417']]
+    }
+];
+
+/* ======================= TRANSPORTS ======================= */
+/* Photos : dépose l'image dans images/transports/ puis remplis credit et url (laisse '' pour ne rien afficher). */
+window.INFOS.transports = [
+    {
+        id: 'bus', title: 'Le bus Sibra',
+        sub: 'Le réseau Sibra est le principal transport en commun du Grand Annecy. Il est très adapté aux étudiants, avec des lignes régulières qui relient les pôles clés.',
+        banner: { img: 'images/transports/bus.jpg', caption: 'Un bus Sibra au P+R de Colmyr', credit: 'Anthony Levrot, CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Annecy_-_74000_-_2022.10.11_-_Bus_Sibra_et_parking-relais_de_Colmyr_%C2%A9_Anthony_Levrot.jpg', pos: 'center' },
+        stats: [['10 min', 'entre deux bus sur la ligne Rythmo 1 aux heures de pointe', 'clock'], ['15-20 min', 'de la gare au campus avec la Rythmo 1', 'route'], ['80 €', 'l’abonnement annuel étudiant', 'wallet']],
+        blocks: [
+            {
+                type: 'plan', h: 'Plan du réseau', credit: 'Sibra, sibra.fr (plan valable à partir du 31/08/2026)', items: [
+                    { main: true, title: 'Annecy centre-ville', d: 'Cœur de réseau urbain : le plus utile pour le campus.', img: 'images/transports/plan-coeur-annecy.png', pdf: '' }
+                ]
+            },
+            {
+                type: 'list', h: 'Les lignes essentielles pour le campus', items: [
+                    { t: 'Ligne Rythmo 1', i: 'bus', d: 'La ligne à haut niveau de service : c’est la plus fréquente. Elle traverse la ville d’ouest en est et relie le pôle d’échanges de la gare (centre-ville) au campus en environ 15 à 20 minutes.' },
+                    { t: 'Ligne 4', i: 'bus', d: 'Elle relie Seynod au campus, en passant par le centre-ville (Bonlieu, gare).' },
+                    { t: 'Ligne 5', i: 'bus', d: 'Elle dessert les quartiers sud (Novel, piscine Jean Régis) et va directement au campus d’Annecy-le-Vieux, sans passer obligatoirement par l’hypercentre.' }
+                ]
+            },
+            {
+                type: 'list', h: 'Les heures de pointe', items: [
+                    { t: 'Le matin', i: 'sunrise', d: 'Affluence maximale entre 7 h 30 et 9 h.' },
+                    { t: 'Le soir', i: 'sunset', d: 'Pic de fréquentation entre 16 h 30 et 18 h 30.' },
+                    { t: 'Plus de bus', i: 'bus', d: 'En semaine, à ces heures-là, la Sibra augmente les passages : la Rythmo 1 passe environ toutes les 10 minutes.' }
+                ]
+            },
+            {
+                type: 'steps', h: 'Prendre l’abonnement étudiant (80 € par an)', items: [
+                    { t: 'Avoir une carte Oùra', d: 'L’abonnement se charge sur une carte Oùra. Les frais d’édition de la carte sont d’environ 5 €.' },
+                    { t: 'Préparer le dossier', d: 'Pièce d’identité, photo récente et justificatif étudiant valable pour l’année universitaire en cours.' },
+                    { t: 'Faire la demande', d: 'En ligne, ou à l’Espace Sibra, devant la gare d’Annecy.', links: [['Tarif étudiant Sibra', 'https://www.sibra.fr/nouveau-tarif-etudiant-des-le-01-07-24/']] }
+                ]
+            },
+            {
+                type: 'bullets', h: 'Ce que comprend l’abonnement', items: [
+                    'Accès illimité aux bus réguliers et aux lignes scolaires.',
+                    'Les services de soirée (Noctibus).',
+                    'Les navettes d’été qui desservent les plages.'
+                ], after: 'Tarif pour les moins de 26 ans, avec justificatif d’inscription.'
+            },
+            { type: 'linkrow', links: [['Site Sibra (horaires, lignes)', 'https://www.sibra.fr/'], ['Les bus sur le site de la Ville', 'https://www.annecy.fr/quotidien/deplacement-et-stationnement/transports-en-commun']] }
+        ]
+    },
+
+    {
+        id: 'train', title: 'Le train',
+        sub: 'La gare d’Annecy est reliée aux réseaux régional et national de la SNCF. Des cartes et des abonnements existent pour les moins de 26 ou 27 ans.',
+        banner: { img: 'images/transports/train.jpg', caption: 'La gare d’Annecy', credit: '', url: '', pos: 'center' },
+        blocks: [
+            { type: 'paras', items: ['Le TER relie Annecy aux grandes villes de la région : Lyon, Grenoble, Chambéry et Genève.'] },
+            {
+                type: 'links', h: 'Trains régionaux : TER Auvergne-Rhône-Alpes', items: [
+                    { t: 'Carte illico Liberté Jeunes', i: 'id-badge-2', d: ['Pour les voyages occasionnels.', '15 € par an.', '50 % de réduction sur les billets TER dans la région Auvergne-Rhône-Alpes, tous les jours et sans restriction d’horaire.'], links: [['Voir la carte', 'https://www.ter.sncf.com/auvergne-rhone-alpes/tarifs-cartes/cartes-reduction/illico-liberte-jeunes']] },
+                    { t: 'Abonnements illico Hebdo ou Mensuel', i: 'calendar', d: ['Pour les trajets réguliers, par exemple rentrer chez ses parents chaque week-end.', 'Trajets illimités sur un parcours défini à l’avance.', '25 % de réduction en semaine et 50 % le week-end sur les autres trajets TER de la région.'], links: [['Abonnement mensuel', 'https://www.ter.sncf.com/auvergne-rhone-alpes/abonnements/tous-les-abonnements/abonnements-ter/illico-mensuel-jeunes']] }
+                ]
+            },
+            {
+                type: 'links', h: 'Trains nationaux : TGV INOUI et Intercités', items: [
+                    { t: 'Carte Avantage Jeune (12-27 ans)', i: 'ticket', d: ['49 € par an.', '30 % de réduction sur les billets TGV INOUI et Intercités.', 'Prix maximum garanti en 2de classe, même en réservant tard : 49 € pour moins de 1 h 30, 69 € entre 1 h 30 et 3 h, 89 € au-delà de 3 h.'], links: [['Voir la carte', 'https://www.sncf-connect.com/train/carte-abonnement-train/jeune']] },
+                    { t: 'Abonnement MAX Jeune', i: 'infinity', d: ['79 € par mois.', 'Billets TGV INOUI et Intercités à 0 €, en nombre illimité.', 'Réservations seulement sur les trains hors périodes de pointe, entre 30 jours et la veille du départ. Un engagement de durée est généralement demandé.'], links: [['Voir l’abonnement', 'https://www.sncf-connect.com/catalogue/description/max-jeune']] }
+                ]
+            },
+            { type: 'tip', label: 'Bon plan', text: 'Pour aller à Genève, vérifie ton titre de transport : certains abonnements français ne sont pas valables au-delà d’Annemasse.' },
+            { type: 'linkrow', h: 'Horaires et billets', links: [['TER Auvergne-Rhône-Alpes (SNCF Connect)', 'https://www.sncf-connect.com/ter-auvergne-rhone-alpes'], ['Cartes de réduction SNCF', 'https://www.sncf-connect.com/app/catalogue'], ['Abonnement MAX Jeune', 'https://www.sncf-connect.com/catalogue/description/max-jeune'], ['Trainline : TER Auvergne-Rhône-Alpes', 'https://www.thetrainline.com/fr/compagnies-ferroviaires/ter/auvergne-rhone-alpes']] }
+        ]
+    },
+
+    {
+        id: 'tarifs', title: 'Tarifs : le récapitulatif',
+        sub: 'Tous les prix étudiants au même endroit, pour comparer.',
+        banner: { img: 'images/transports/tarifs.jpg', caption: 'Se déplacer à petit prix', credit: '', url: '', pos: 'center' },
+        stats: [['80 €', 'bus Sibra, par an', 'bus'], ['15 €', 'carte TER illico Liberté Jeunes, par an', 'train'], ['49 €', 'carte Avantage Jeune (TGV), par an', 'ticket'], ['79 €', 'abonnement MAX Jeune, par mois', 'infinity']],
+        blocks: [
+            {
+                type: 'facts', items: [
+                    ['Bus Sibra', 'Abonnement annuel étudiant : 80 € (carte Oùra : environ 5 €)'],
+                    ['TER', 'Carte illico Liberté Jeunes : 15 € par an, 50 % de réduction'],
+                    ['TER, trajets réguliers', 'Illico Hebdo ou Mensuel : illimité sur un parcours'],
+                    ['TGV et Intercités', 'Carte Avantage Jeune : 49 € par an, 30 % de réduction'],
+                    ['TGV, voyageurs fréquents', 'MAX Jeune : 79 € par mois']
+                ]
+            },
+            { type: 'tip', label: 'Notre conseil', text: 'Pour aller au campus chaque jour, l’abonnement bus à 80 € par an est le plus économique. Pour rentrer chez toi, compare la carte TER (15 €) et la carte Avantage Jeune (49 €).' }
+        ],
+        note: 'Les prix changent : vérifie toujours sur le site officiel avant de payer.',
+        sources: [['Tarif étudiant Sibra', 'https://www.sibra.fr/nouveau-tarif-etudiant-des-le-01-07-24/'], ['TER Auvergne-Rhône-Alpes', 'https://www.ter.sncf.com/auvergne-rhone-alpes/tarifs-cartes/cartes-reduction/illico-liberte-jeunes'], ['Cartes de réduction SNCF', 'https://www.sncf-connect.com/app/catalogue'], ['SNCF : abonnement MAX Jeune', 'https://www.sncf-connect.com/catalogue/description/max-jeune']]
+    },
+
+    {
+        id: 'voiture', title: 'Voiture et stationnement',
+        sub: 'À Annecy, le stationnement est strict en centre-ville et limité près du campus : voici les règles et les alternatives.',
+        banner: { img: 'images/transports/voiture.jpg', caption: 'Parking-relais de Colmyr, Annecy', credit: 'Anthony Levrot, CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Annecy_-_74000_-_2022.10.11_-_Bus_Sibra_et_parking-relais_de_Colmyr_%C2%A9_Anthony_Levrot.jpg', pos: 'center' },
+        blocks: [
+            {
+                type: 'bullets', h: 'Sur le campus (Annecy-le-Vieux)', items: [
+                    'Les parkings internes de l’IUT et de l’USMB sont à accès contrôlé par barrière, réservés aux véhicules autorisés par l’université.',
+                    'Un parking extérieur existe près de l’IUT et de la bibliothèque universitaire, mais il est rarement assez grand pour tous les étudiants.',
+                    'Le parking de l’IAE Savoie Mont-Blanc est une autre solution à proximité.',
+                    'Certaines résidences (Crous Tom Morel, Les Belles Années) ont des places privées payantes, par exemple environ 18 € par mois au Crous.'
+                ]
+            },
+            {
+                type: 'bullets', h: 'Les parcs relais (P+R)', items: [
+                    'Tu laisses ta voiture gratuitement en périphérie et tu finis ton trajet en bus, surtout sur les lignes Rythmo.',
+                    'Pour les étudiants : le P+R saisonnier IUT, ou le P+R Vignières-Pommaries (gratuit).'
+                ]
+            },
+            {
+                type: 'list', h: 'Stationnement en centre-ville', items: [
+                    { t: 'Règle générale', i: 'clock', d: 'Depuis le 1er juillet 2026, les 30 premières minutes sont gratuites, dans toutes les zones du centre-ville. Paiement à l’horodateur ou avec l’appli PayByPhone.' },
+                    { t: 'Zone rouge (hypercentre)', i: 'parking', d: 'Stationnement payant limité à 3 h. Gratuit le dimanche et les jours fériés (hors saison d’été).' },
+                    { t: 'Zone verte', i: 'parking', d: 'Payant de 9 h à 12 h et de 14 h à 18 h, du lundi au samedi, limité à 7 h. Gratuit le dimanche et les jours fériés.' },
+                    { t: 'Zone orange', i: 'parking', d: 'Payant de 9 h à 12 h et de 14 h à 18 h, du lundi au vendredi, limité à 7 h. Gratuit le samedi, le dimanche et les jours fériés.' }
+                ]
+            },
+            { type: 'linkrow', links: [['Règlement du stationnement (Ville d’Annecy)', 'https://abonnementstationnement.annecy.fr/terms-of-service'], ['Les 30 minutes gratuites', 'https://www.annecy.fr/annuaires/actualites/detail/ajustement-de-la-tarification-du-stationnement-a-annecy']] }
+        ],
+        note: 'Les règles de stationnement évoluent : vérifie sur le site de la Ville.'
     }
 ];
